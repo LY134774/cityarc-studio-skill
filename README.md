@@ -15,19 +15,40 @@
 
 20 秒，39 镜。点击封面打开播放页。
 
-## 怎么用
+## 🚀 一句话安装（推荐）
 
-[下载 Skill 安装包（内含默认音乐）](https://github.com/LY134774/cityarc-studio-skill/releases/download/v0.1.0/cityarc-studio-0.1.0.zip)
+复制下面整段话，发给 Codex、Claude Code 或其他支持 Skill 的 AI 助手。
 
-把本仓库交给支持 Skill 的助手，告诉它
+```text
+请帮我安装下面这个仓库里的 cityarc-studio Skill，并检查运行环境。
+https://github.com/LY134774/cityarc-studio-skill
+```
 
-> 请检查并安装这个仓库里的 cityarc-studio。帮我做一条广东顺德宣传片，先给我看分镜。
+[下载 Skill 安装包（含默认音乐）](https://github.com/LY134774/cityarc-studio-skill/releases/download/v0.1.0/cityarc-studio-0.1.0.zip) · [安装与环境检查](docs/guide.md)
 
-手动安装时将整个 [cityarc-studio](cityarc-studio) 目录复制到 Codex 的 ~/.agents/skills/ 或 Claude Code 的 ~/.claude/skills/，保留目录里的许可文件。不要覆盖已有同名目录。重新打开会话，再输入地名。
+<details>
+<summary>手动安装方法</summary>
 
-1. 选一个地方，再选本地默认音乐、自己的音频或视频原声。已附顺德样片的默认音乐，详见[音乐说明](cityarc-studio/assets/MUSIC.md)。
-2. Agent 调研、分析节拍，生成独立图片和可打开参考弧线的分镜页。生图需宿主支持，可能消耗额度。
-3. 按镜号反馈或确认。通过后在本地生成 MP4 和检查报告。首版不用图生视频服务。
+解压后，将完整的 `cityarc-studio` 文件夹复制到对应目录，保留所有许可文件。已有同名文件夹时请先备份。
+
+- Codex 使用 `~/.agents/skills/`
+- Claude Code 使用 `~/.claude/skills/`
+
+</details>
+
+## 开始制作
+
+安装完成后，新开一个对话，发送下面这句话。
+
+```text
+请用 $cityarc-studio 帮我制作一条城市宣传片。
+```
+
+1. **选地点**　告诉助手你想拍的城市、区县或家乡。
+2. **选音乐**　使用[顺德样片的默认音乐](cityarc-studio/assets/MUSIC.md)，或上传自己的音频、视频。
+3. **审分镜**　按镜号提出修改，满意后确认。助手会在本地合成 MP4 并检查成片。
+
+助手负责调研、生图和卡点剪辑。无需编程或手动剪辑，首版不调用图生视频服务。生图需要助手支持，可能消耗额度。
 
 需要 Python 3.10+、FFmpeg、ffprobe、中文字体及 Python 依赖，见[环境与测试](docs/guide.md)。Windows + AMD RX 6600 已跑通。其他系统仍需实机验证。自定义曲不固定为 39 镜。画面为 AI 艺术化演绎，结果受素材、音乐和显卡影响。
 

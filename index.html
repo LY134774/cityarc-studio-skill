@@ -1,1 +1,54 @@
-<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>万城一弧 · CityArc Studio</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#123e33;font:16px/1.7 system-ui}main{width:min(94%,980px);margin:auto;padding:24px 0 60px}header{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.1em;border-bottom:1px solid #abb8ac;padding:12px 0}h1{margin:16px 0 0;font:600 clamp(38px,6vw,68px) SimSun,serif}p{margin:8px 0 18px}video{background:#10352a;width:100%;display:block;aspect-ratio:16/9}strong{color:#a24022}section{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin:16px 0 10px}a{color:inherit;text-underline-offset:5px}li{padding-bottom:6px}small{color:#506259}</style><main><header><b>CITYARC STUDIO</b><span>SHUNDE　/　01</span></header><h1>万城一弧</h1><p>输入一个地名，审一遍分镜，把家乡的风物连成一条弧。</p><section><b>广东 · 顺德　 SHUNDE</b><strong>🔊 请打开声音，听鼓点与画面的切换。</strong></section><video controls playsinline preload="metadata" poster="examples/shunde/cover.jpg" src="examples/shunde/Shunde.mp4">请用下方链接打开原片。</video><section><small>原片　20 秒　/　39 镜　/　1080p　/　60 fps</small><a href="examples/shunde/Shunde.mp4">打开原片</a><a href="examples/shunde/preview.mp4">轻量预览</a></section><h2>如何开始</h2><ol><li>告诉助手想拍的城市，选择默认音乐或自己的音视频。</li><li>查看带有参考弧线的分镜稿，按镜号提出修改。</li><li>确认后由本地程序合成和检查。首版不调用图生视频服务。</li></ol><p>例如 “使用 $cityarc-studio 做一条我的家乡宣传片，先给我看分镜。”</p><small>AI 艺术化画面 · 项目基于 CityArc 的部分代码 · <a href="https://github.com/LY134774/cityarc-studio-skill/blob/main/cityarc-studio/assets/MUSIC.md">音乐说明</a></small></main></html>
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>万城一弧 · CityArc Studio</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#123e33;font:16px/1.7 system-ui}main{width:min(94%,980px);margin:auto;padding:24px 0 60px}header{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.1em;border-bottom:1px solid #abb8ac;padding:12px 0}h1{margin:16px 0 0;font:600 clamp(38px,6vw,68px) SimSun,serif}p{margin:8px 0 18px}video{background:#10352a;width:100%;display:block;aspect-ratio:16/9}strong{color:#a24022}section{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin:16px 0 10px}a{color:inherit;text-underline-offset:5px}li{padding-bottom:6px}small{color:#506259}
+.install{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px;margin:14px 0 0}
+.install>*{display:flex;justify-content:center;align-items:center;border:1px solid #56786d;border-radius:8px;color:#123e33;min-height:48px;padding:9px 12px;font:600 16px/1.45 system-ui;cursor:pointer;text-decoration:none}
+.install button{background:#123e33;color:white}
+.install>*:focus-visible{outline:3px solid #a24022;outline-offset:3px}
+h2{margin:26px 0 0;line-height:1.4}
+#status{display:block;margin-top:8px;color:#86361c;font-weight:600}
+#prompt,code{font:inherit;overflow-wrap:anywhere}
+#prompt{width:100%;padding:10px;border:1px solid #56786d;background:white;color:inherit;resize:vertical}
+ol{padding-left:1.5em}
+@media(max-width:620px){
+  .install{grid-template-columns:1fr 1fr;gap:9px}
+  .install button{grid-column:1/-1}
+  .install>*{font-size:15px;padding:8px 4px}
+  section small{width:100%}
+  header{font-size:11px}
+  main{padding-top:8px;width:92%}
+}
+</style><main><header><b>CITYARC STUDIO</b><span>SHUNDE　/　01</span></header><h1>万城一弧</h1><p>输入一个地名，审一遍分镜，把家乡的风物连成一条弧。</p><section><b>广东 · 顺德　 SHUNDE</b><strong>🔊 请打开声音，听鼓点与画面的切换。</strong></section><video controls playsinline preload="metadata" poster="examples/shunde/cover.jpg" src="examples/shunde/Shunde.mp4">请用下方链接打开原片。</video><section><small>原片　20 秒　/　39 镜　/　1080p　/　60 fps</small><a href="examples/shunde/Shunde.mp4">打开原片</a><a href="examples/shunde/preview.mp4">轻量预览</a></section><h2>一句话安装</h2>
+<p>复制安装指令，发给 Codex 或 Claude Code。助手会帮你安装并检查运行环境。</p>
+<div class="install">
+  <button id="copy" type="button">一键复制安装指令</button>
+  <a href="https://github.com/LY134774/cityarc-studio-skill/releases/download/v0.1.0/cityarc-studio-0.1.0.zip">下载 Skill</a>
+  <a href="https://github.com/LY134774/cityarc-studio-skill">GitHub 项目</a>
+</div>
+<span id="status" role="status"></span>
+<textarea id="prompt" aria-label="安装指令" readonly rows="4">请帮我安装下面这个仓库里的 cityarc-studio Skill，并检查运行环境。
+https://github.com/LY134774/cityarc-studio-skill</textarea>
+<script>
+  const promptBox = document.getElementById('prompt');
+  const feedback = document.getElementById('status');
+  promptBox.hidden = true;
+  document.getElementById('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(promptBox.value);
+      promptBox.hidden = true;
+      feedback.textContent = '安装指令已复制，请粘贴到助手的对话框。';
+    } catch {
+      promptBox.hidden = false;
+      promptBox.focus();
+      promptBox.select();
+      feedback.textContent = '浏览器未能自动复制，请手动复制下方两行。';
+    }
+  });
+</script>
+<h2>开始制作</h2>
+<p>安装完成后，新开一个对话，发送「请用 <code>$cityarc-studio</code> 帮我制作一条城市宣传片。」</p>
+<ol>
+  <li><b>选地点</b>　告诉助手想拍的城市、区县或家乡。</li>
+  <li><b>选音乐</b>　沿用顺德样片的音乐，或上传自己的音频、视频。</li>
+  <li><b>审分镜</b>　按镜号提出修改。确认后，助手会在本地合成并检查成片。</li>
+</ol>
+<p>无需编程或手动剪辑。首版不调用图生视频服务，生图可能消耗额度。</p>
+<small>AI 艺术化画面 · 项目基于 CityArc 的部分代码 · <a href="https://github.com/LY134774/cityarc-studio-skill/blob/main/cityarc-studio/assets/MUSIC.md">音乐说明</a></small></main></html>
