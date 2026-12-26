@@ -2,9 +2,9 @@
 
 Make a short hometown film with aligned curved silhouettes, bilingual titles and music-driven edits. [中文](README.md)
 
-[![Play Shunde](examples/shunde/cover.jpg)](examples/shunde/preview.mp4)
+[![Play Shunde](examples/shunde/cover.jpg)](https://ly134774.github.io/cityarc-studio-skill/)
 
-**Turn on the sound when viewing the Shunde example.** [Play preview](examples/shunde/preview.mp4) · [Full 1080p60 film](examples/shunde/Shunde.mp4) · [Storyboard](examples/shunde/storyboard.json)
+**Turn on the sound when viewing the Shunde example.** [Play preview](https://ly134774.github.io/cityarc-studio-skill/) · [Full 1080p60 film](https://ly134774.github.io/cityarc-studio-skill/examples/shunde/Shunde.mp4) · [Storyboard](examples/shunde/storyboard.json)
 
 [Download the Skill ZIP](https://github.com/LY134774/cityarc-studio-skill/releases/download/v0.1.0/cityarc-studio-0.1.0.zip)
 

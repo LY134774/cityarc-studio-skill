@@ -9,11 +9,11 @@
 **🔊 观看时请打开声音，留意龙舟鼓点和切换节奏。**
 
 <!-- CITYARC_DEMO -->
-[![点击观看广东顺德](examples/shunde/cover.jpg)](examples/shunde/preview.mp4)
+[![点击观看广东顺德](examples/shunde/cover.jpg)](https://ly134774.github.io/cityarc-studio-skill/)
 
-[▶ 播放预览](examples/shunde/preview.mp4) · [1080p60 原片](examples/shunde/Shunde.mp4) · [分镜参数与动作说明](examples/shunde/storyboard.json)
+[▶ 播放预览](https://ly134774.github.io/cityarc-studio-skill/) · [1080p60 原片](https://ly134774.github.io/cityarc-studio-skill/examples/shunde/Shunde.mp4) · [分镜参数与动作说明](examples/shunde/storyboard.json)
 
-20 秒，39 镜。下载完整源码后可在浏览器打开 index.html 直接播放。
+20 秒，39 镜。点击封面打开播放页。
 
 ## 怎么用
 
