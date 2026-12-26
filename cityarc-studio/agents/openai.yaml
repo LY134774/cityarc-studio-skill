@@ -1,0 +1,4 @@
+interface:
+  display_name: "万城一弧 · CityArc Studio"
+  short_description: "根据地名和音乐策划圆弧文旅短片，审阅分镜后本地渲染"
+  default_prompt: "使用 $cityarc-studio 制作一条城市宣传片，先确认城市和音乐，再给我看分镜。"
